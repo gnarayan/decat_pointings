@@ -1,10 +1,11 @@
 [
  {
   "SCRIPT_COMMENT": "YES",
-  "ditherPattern": "Rectangle",
+  "ditherPattern": "line",
   "SEQ_LEN": 4,
-  "RA_offset": 20,
-  "dec_offset": 20,
+  "RA_offset": 40,
+  "dec_offset": 40,
+  "num": 4,
   "expType": "object",
   "RA": 35.18379,
   "dec": -49.2135,
@@ -13,65 +14,65 @@
   "epoch": 2000.0,
   "object": "p9-candidate",
   "count": 1,
-  "comment": "For 8 Dec. 2026 Obs.",
   "propid": "2026B-649930",
   "proposer": "Phan",
-  "program": "Identifying the Keplerian motion of Planet Nine candidate with DECam"
+  "program": "Identifying the Keplerian motion of Planet Nine candidate with DECam",
+  "centerCcd": "[N4;absolute;35.18379;-49.2135]"
  },
  {
   "expType": "object",
   "RA": 35.18379,
-  "dec": -49.2135,
+  "dec": -49.131349,
   "filter": "r",
   "expTime": 900,
   "epoch": 2000.0,
   "object": "p9-candidate",
   "count": 1,
-  "comment": "For 8 Dec. 2026 Obs.",
   "propid": "2026B-649930",
   "proposer": "Phan",
-  "program": "Identifying the Keplerian motion of Planet Nine candidate with DECam"
+  "program": "Identifying the Keplerian motion of Planet Nine candidate with DECam",
+  "centerCcd": "[N4;absolute;35.18379;-49.2135]"
  },
  {
   "expType": "object",
-  "RA": 35.192295,
-  "dec": -49.2135,
+  "RA": 35.200773,
+  "dec": -49.120238,
   "filter": "r",
   "expTime": 900,
   "epoch": 2000.0,
   "object": "p9-candidate",
   "count": 1,
-  "comment": "For 8 Dec. 2026 Obs.",
   "propid": "2026B-649930",
   "proposer": "Phan",
-  "program": "Identifying the Keplerian motion of Planet Nine candidate with DECam"
+  "program": "Identifying the Keplerian motion of Planet Nine candidate with DECam",
+  "centerCcd": "[N4;absolute;35.18379;-49.2135]"
  },
  {
   "expType": "object",
-  "RA": 35.192295,
-  "dec": -49.207944,
+  "RA": 35.217756,
+  "dec": -49.109127,
   "filter": "r",
   "expTime": 900,
   "epoch": 2000.0,
   "object": "p9-candidate",
   "count": 1,
-  "comment": "For 8 Dec. 2026 Obs.",
   "propid": "2026B-649930",
   "proposer": "Phan",
-  "program": "Identifying the Keplerian motion of Planet Nine candidate with DECam"
+  "program": "Identifying the Keplerian motion of Planet Nine candidate with DECam",
+  "centerCcd": "[N4;absolute;35.18379;-49.2135]"
  },
  {
   "expType": "object",
-  "RA": 35.18379,
-  "dec": -49.207944,
+  "RA": 35.234739,
+  "dec": -49.098016,
   "filter": "r",
   "expTime": 900,
   "epoch": 2000.0,
   "object": "p9-candidate",
   "count": 1,
-  "comment": "For 8 Dec. 2026 Obs.",
   "propid": "2026B-649930",
   "proposer": "Phan",
-  "program": "Identifying the Keplerian motion of Planet Nine candidate with DECam"
+  "program": "Identifying the Keplerian motion of Planet Nine candidate with DECam",
+  "centerCcd": "[N4;absolute;35.18379;-49.2135]"
  }
 ]

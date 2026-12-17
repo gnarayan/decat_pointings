@@ -10,7 +10,8 @@ debass2612172026ajya_P1 [20 -27] LCO requestgroup 2769481
 debass2612172026akvd_P1 [82 22] LCO requestgroup 2769482
 debass2612172026aici_P1 [359 -27] LCO requestgroup 2769483
 debass2612172026aiop_P1 [55 22] LCO requestgroup 2769484
+debass2612172026akqi_P1 [44 7] LCO requestgroup 2769574
 
 Window: 2026-12-18T01:18:57.661965+00:00 to 2026-12-18T08:00:19.346183+00:00 (UTC)
-LCO-charged total if all complete: 43.7 minutes
+LCO-charged total if all complete: 48.2 minutes
 LCO schedules the order and night; completion is tracked with aeon-sync.

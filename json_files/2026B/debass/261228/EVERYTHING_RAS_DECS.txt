@@ -1,0 +1,18 @@
+AEON queue submission (LCO Observation Portal); record only, not for manual execution.
+
+debass2612282026anoo_P1 [74 0] LCO requestgroup 2781578
+debass2612282026apky_P1 [159 15] LCO requestgroup 2781579
+debass2612282026amyk_P1 [71 -12] LCO requestgroup 2781580
+debass2612282026anol_P1 [116 7] LCO requestgroup 2781581
+debass2612282026antk_P1 [70 -14] LCO requestgroup 2781582
+debass2612282026anrv_P1 [32 -16] LCO requestgroup 2781583
+debass2612282026aprn_P1 [77 -21] LCO requestgroup 2781584
+debass2612282026anfx_P1 [97 -62] LCO requestgroup 2781585
+debass2612282026aosj_P1 [28 -19] LCO requestgroup 2781586
+debass2612282026alwq_P1 [27 -10] LCO requestgroup 2781587
+debass2612282026anmd_P1 [201 -32] LCO requestgroup 2781588
+debass2612282026aoxu_P1 [87 -40] LCO requestgroup 2781589
+
+Window: 2026-12-29T04:45:07.164689+00:00 to 2026-12-30T08:07:15.651098+00:00 (UTC)
+LCO-charged total if all complete: 53.6 minutes
+LCO schedules the order and night; completion is tracked with aeon-sync.
